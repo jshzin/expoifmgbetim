@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#f7f5f0" />
+  <title>IFMG Campus Betim-2026 — Da Visão à Cosmovisão</title>
+  <meta name="description" content="Exposição de instalações artísticas desenvolvidas por estudantes do IFMG · Campus Betim. Arte, território e memória dos povos originários." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Inter:wght@400;500&family=Geist+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <div class="indigena-bg" aria-hidden="true" id="indigena-bg"></div>
+
+  
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="#topo" class="logo-link" aria-label="Início — IFMG Campus Betim-2026">
+        <span class="logo-title">IFMG Campus Betim-2026</span>
+        <span class="logo-year">2026</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#exposicao" class="nav-link">A Exposição</a></li>
+          <li><a href="#obras" class="nav-link">Obras</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+   
+    <section id="topo" class="hero">
+      <div class="hero-content animate-fade-in-up">
+        <p class="eyebrow">Instalações IFMG · 2026</p>
+        <h1 class="hero-title">Da Visão à Cosmovisão</h1>
+        <div class="rule-gold" aria-hidden="true"></div>
+        <p class="hero-subtitle">
+          Exposição de instalações artísticas desenvolvidas por estudantes do IFMG — Campus Betim.
+        </p>
+        <a href="#exposicao" class="hero-cta">
+          Entrar na exposição
+          <span aria-hidden="true" class="hero-cta-line"></span>
+        </a>
+      </div>
+      <div class="hero-strip">
+        <div class="hero-slideshow" id="hero-slideshow">
+      
+        </div>
+        <div class="hero-slide-label" id="hero-slide-label"></div>
+      </div>
+    </section>
+
+ 
+    <section id="exposicao" class="curatorial">
+      <div class="curatorial-grid">
+        <div class="reveal curatorial-left">
+          <p class="eyebrow">Texto curatorial</p>
+          <h2 class="curatorial-title">Da visão à cosmovisão</h2>
+          <div class="curatorial-quote-block">
+            <p class="curatorial-quote">
+              Um convite para olhar a terra não como recurso, mas como corpo, história e existência.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveal curatorial-right" data-delay="120">
+          <div class="curatorial-paragraphs">
+            <p>Esta exposição nasce do encontro entre arte, território e escuta. Inspirados pelas produções de artistas indígenas contemporâneos como Glicéria Tupinambá, Olinda Tupinambá e Ziel Karapotó, estudantes do Ensino Médio Integrado do IFMG – Campus Betim transformaram o espaço escolar em território de memória, denúncia e resistência.</p>
+            <p>As instalações aqui apresentadas não pretendem apenas representar questões indígenas, mas provocar experiências sensoriais e reflexivas sobre aquilo que historicamente foi silenciado: o apagamento das culturas originárias, a violência colonial, a destruição ambiental e a disputa permanente pelos territórios e pelas narrativas.</p>
+            <p>Ao ocupar corredores, jardins, árvores, pedras, terra e espaços de passagem do campus, as obras convidam o público a desacelerar o olhar e perceber o corpo em relação com o ambiente. O território deixa de ser apenas cenário e passa a operar como matéria viva da experiência artística.</p>
+            <p>Mais do que respostas, as obras apresentam perguntas: Quem tem o direito de contar a história? O que significa preservar um território? O que permanece vivo mesmo após séculos de violência? Como ouvir aquilo que foi sistematicamente silenciado?</p>
+          </div>
+          <div class="curatorial-author">
+            <p class="author-name">Prof. Tiago Cruvinel — site feito por João Pedro Moraes 1 Aut T2 (@joaomrsl)</p>
+            <p class="author-role">Disciplina de Artes — IFMG Campus Betim</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="obras" class="obras-header">
+      <div class="reveal obras-header-inner">
+        <p class="eyebrow">As instalações</p>
+        <h2 class="section-title">Obras em exposição</h2>
+        <div class="rule-gold rule-centered" aria-hidden="true"></div>
+        <p class="section-subtitle">
+          Doze instalações criadas a partir das poéticas de artistas indígenas contemporâneos. Cada obra propõe uma experiência sensorial sobre território, memória e resistência.
+        </p>
+      </div>
+    </section>
+
+    <div id="artworks-container"></div>
+
+
+    <section id="galeria" class="gallery-section">
+      <div class="reveal gallery-header">
+        <p class="eyebrow">Acervo visual</p>
+        <h2 class="section-title">Galeria</h2>
+        <div class="rule-gold rule-centered" aria-hidden="true"></div>
+        <p class="section-subtitle">
+          Registros das instalações que ocuparam corredores, jardins e espaços de passagem do campus. Clique em uma imagem para ampliá-la.
+        </p>
+      </div>
+      <div class="gallery-masonry" id="gallery-grid"></div>
+    </section>
+
+  </main>
+
+ 
+  <footer id="site-footer">
+    <p>Mensagem de Olinda Tupinambá:</p>
+    <img src="obras/olinda-email/olindaemail.png" alt="Email de Olinda Tupinambá" class="footer-email">
+    <div class="rule-gold rule-centered" aria-hidden="true" style="width:4rem;margin-bottom:1.5rem;"></div>
+    <p class="footer-title">Instituto Federal de Minas Gerais — IFMG</p>
+    <p class="footer-campus">Campus Betim · 2026</p>
+    <p class="footer-desc">
+      Exposição de instalações artísticas desenvolvidas por estudantes do Ensino Médio Integrado. Curadoria e orientação artística de Prof. Tiago Cruvinel.
+    </p>
+    <p>
+      Qualquer incoerência em relação às informações da exposição, por favor, entre em contato com o Prof. Tiago Cruvinel.
+    </p>
+  </footer>
+
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem" hidden>
+    <div class="lb-top">
+      <span class="lb-counter" id="lb-counter"></span>
+      <button class="lb-close" id="lb-close" aria-label="Fechar">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="lb-body">
+      <button class="lb-nav lb-prev" id="lb-prev" aria-label="Imagem anterior">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <figure class="lb-figure">
+        <img src="" alt="" class="lb-img" id="lb-img" />
+        <figcaption class="lb-caption" id="lb-caption"></figcaption>
+      </figure>
+      <button class="lb-nav lb-next" id="lb-next" aria-label="Próxima imagem">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="artworks.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
